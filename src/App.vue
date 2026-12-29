@@ -20,29 +20,5 @@ import { RouterLink, RouterView } from 'vue-router'
 </template>
 
 <style scoped>
-.topbar {
-  background-color: #2c3e50;
-  padding: 1rem 2rem;
-}
 
-nav {
-  display: flex;
-  gap: 1.5rem;
-}
-
-nav a {
-  color: #ecf0f1;
-  text-decoration: none;
-  font-weight: 500;
-}
-
-/* Automatically added by Vue Router to the current page link */
-nav a.router-link-active {
-  color: #42b983;
-  border-bottom: 2px solid #42b983;
-}
-
-.content {
-  padding: 2rem;
-}
 </style>
