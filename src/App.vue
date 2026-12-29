@@ -1,47 +1,35 @@
 <script setup lang="ts">
-import HelloWorld from './components/HelloWorld.vue'
-import TheWelcome from './components/TheWelcome.vue'
+import { ref, computed } from 'vue'
+import TopBar from './components/TopBar.vue'
+import Home from './components/BarMaker.vue'
+import Recipes from './components/Recipes.vue'
+import About from './components/About.vue'
+
+// 1. Track which tab is currently selected
+const currentTab = ref('home')
+
+// 2. Map tab IDs to their actual components
+const views: Record<string, any> = {
+  home: Home,
+  about: About,
+  recipes: Recipes
+}
+
+// 3. Pick the active component based on currentTab
+const activeComponent = computed(() => views[currentTab.value])
 </script>
 
 <template>
-  <header>
-    <img alt="Vue logo" class="logo" src="./assets/logo.svg" width="125" height="125" />
+  <!-- Listen for the @select event from TopBar -->
+  <TopBar :active-tab="currentTab" @select="currentTab = $event" />
 
-    <div class="wrapper">
-      <HelloWorld msg="You did it!" />
-    </div>
-  </header>
-
-  <main>
-    <TheWelcome />
+  <main class="content">
+    <component :is="activeComponent" />
   </main>
 </template>
 
 <style scoped>
-header {
-  line-height: 1.5;
-}
-
-.logo {
-  display: block;
-  margin: 0 auto 2rem;
-}
-
-@media (min-width: 1024px) {
-  header {
-    display: flex;
-    place-items: center;
-    padding-right: calc(var(--section-gap) / 2);
-  }
-
-  .logo {
-    margin: 0 2rem 0 0;
-  }
-
-  header .wrapper {
-    display: flex;
-    place-items: flex-start;
-    flex-wrap: wrap;
-  }
+.content {
+  padding: 2rem;
 }
 </style>

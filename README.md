@@ -1,8 +1,8 @@
-# 🍫 En'CAA
+# En'CAA
 
 **Créez votre alternative faite-maison aux barres protéinées industrielles.**
 
-En'CAA est une application web responsive conçue dans le cadre d'un **Travail Interdisciplinaire de Maturité Professionnelle (TIP)** au CPNE (2026–2027). Elle permet aux étudiants, sportifs et personnes actives de concevoir, personnaliser, sauvegarder et partager leurs propres recettes de barres protéinées — en maîtrisant leurs ingrédients, leurs allergies, leur budget et leurs apports nutritionnels.
+En'CAA est une application web responsive conçue dans le cadre d'un **Travail Interdisciplinaire de Maturité Professionnelle (TIP)** au CPNE. Elle permet aux étudiants, sportifs et personnes actives de concevoir, personnaliser, sauvegarder et partager leurs propres recettes de barres protéinées — en maîtrisant leurs ingrédients, leurs allergies, leur budget et leurs apports nutritionnels.
 
 ---
 
