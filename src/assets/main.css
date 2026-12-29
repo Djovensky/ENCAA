@@ -1,0 +1,25 @@
+:root {
+  --pink: #f5c9da;
+  --brown: #8a683a;
+  --tan: #cfa774;
+  --canvas: #eeeeee;
+  --text: #333333;
+  --menu-text: #716d68;
+  --white: #ffffff;
+  --blush: #fdf4f8;
+  --sage: #4e7a5b;
+  --line: #dedbd6;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  min-height: 100%;
+  background-color: var(--canvas);
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
