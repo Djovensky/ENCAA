@@ -1,35 +1,25 @@
-@import './base.css';
-
-#app {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
-  font-weight: normal;
+:root {
+  --pink: #f5c9da;
+  --brown: #8a683a;
+  --tan: #cfa774;
+  --canvas: #eeeeee;
+  --text: #333333;
+  --menu-text: #716d68;
+  --white: #ffffff;
+  --blush: #fdf4f8;
+  --sage: #4e7a5b;
+  --line: #dedbd6;
 }
 
-a,
-.green {
-  text-decoration: none;
-  color: hsla(160, 100%, 37%, 1);
-  transition: 0.4s;
-  padding: 3px;
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
 }
 
-@media (hover: hover) {
-  a:hover {
-    background-color: hsla(160, 100%, 37%, 0.2);
-  }
-}
-
-@media (min-width: 1024px) {
-  body {
-    display: flex;
-    place-items: center;
-  }
-
-  #app {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    padding: 0 2rem;
-  }
+html, body {
+  margin: 0;
+  min-height: 100%;
+  background-color: var(--canvas);
+  font-family: "Plus Jakarta Sans", sans-serif;
 }
