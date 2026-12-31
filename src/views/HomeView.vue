@@ -5,17 +5,29 @@
 <template>
   <!-- Introduction -->
   <section>
-    <div>
-      <span>???</span>
-      <h1>
-        Ta barre protéinée.
-        <br>
-        <em>faites par toi.</em>
-      </h1>
-      <p>Des ingrédients simples, un budget maîtrisé et une recette qui s’adapte vraiment à ton quotidien.</p>
+    <div class="intro">
+      <div class="intro_text">
+        <span>UN PROJET TIP</span>
+        <h1>
+          Ta barre protéinée.
+          <br>
+          <em>Faite par toi.</em>
+        </h1>
+        <p>Des ingrédients simples, un budget maîtrisé et une recette qui s’adapte vraiment à ton quotidien.</p>
+        <button class="createViewBtn" @click="$router.push('/creer-ma-barre')">
+          Créer ma barre
+          <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M14 7l5 5-5 5"></path></svg>
+        </button>
+        <button class="viewRecipesBtn" @click="$router.push('/recettes')">
+          Consulter les recettes
+          <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M14 7l5 5-5 5"></path></svg>
+        </button>
+      </div>
+
+      <div class="home_img">
+      
+      </div>
     </div>
-    <button>Créer ma barre</button>
-    <button>Consulter les recettes</button>
   </section>
   
   <!-- How it works -->
@@ -47,7 +59,7 @@
         </div>
       </div>
     </div>
-    
+
     <button>Composer ma barre</button>
     <button>Consulter les recettes</button>    
   </section>
@@ -84,5 +96,75 @@
 </template>
 
 <style scoped>
+.intro {
+  display: flex;
+  align-items: center;
+  gap: 6rem;
+  margin: 4rem 0;
+}
+
+.intro p {
+  font-size: 1.25rem;
+  color: var(--text);
+}
+
+.intro_text span {
+  font-size: 0.875rem;
+  color: var(--brown);
+  font-weight: bold;
+}
+
+.intro_text {
+  max-width: 40rem;
+}
+
+.home_img {
+  height: 500px;
+  width: 600px;
+  background-color: var(--pink);
+  border-radius: 50%;
+}
+
+.createViewBtn {
+  border: 0;
+  border-radius: 12px;
+  background: var(--brown);
+  color: white;
+  min-height: 46px;
+  padding: 0 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  font-weight: 700;
+  font-size: 14px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.createViewBtn:hover {
+  cursor: pointer;
+  transform: translateY(-3px);
+}
+
+.viewRecipesBtn {
+  border: 0;
+  background: var(--canvas);
+  color: var(--text);
+  min-height: 46px;
+  padding: 0 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  font-weight: 700;
+  font-size: 14px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.viewRecipesBtn:hover {
+  opacity: 80%;
+  cursor: pointer;
+  transform: translateY(-3px);
+}
 
 </style>

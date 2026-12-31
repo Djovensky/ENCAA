@@ -28,6 +28,7 @@ import { RouterLink, RouterView } from 'vue-router'
 .logo {
   height: 10rem;
   padding: 0.5rem 0 0 0;
+  filter: brightness(0.8);
 }
 
 .topbar {
@@ -77,10 +78,11 @@ import { RouterLink, RouterView } from 'vue-router'
     gap: 9px;
     font-weight: 700;
     font-size: 14px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .composeBtn:hover {
   cursor: pointer;
-  opacity: 80%;
+  transform: translateY(-3px);
 }
 </style>
