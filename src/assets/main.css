@@ -7,7 +7,7 @@
   --menu-text: #716d68;
   --white: #ffffff;
   --blush: #fdf4f8;
-  --sage: #4e7a5b;
+  --lime: #e7e5e0;
   --line: #dedbd6;
 }
 
@@ -43,6 +43,14 @@ h2 {
   color: var(--text);
   font-weight: bolder;
   margin: 0;
+}
+
+h3 {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 1.25rem;
+  color: var(--text);
+  margin: 2rem 0 0 0;
+  font-weight: 400;
 }
 
 em, span {
