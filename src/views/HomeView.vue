@@ -13,11 +13,14 @@
           <br>
           <em>Faite par toi.</em>
         </h1>
+
         <p>Des ingrédients simples, un budget maîtrisé et une recette qui s’adapte vraiment à ton quotidien.</p>
-        <button class="createViewBtn" @click="$router.push('/creer-ma-barre')">
+
+        <button class="createBarBtn" @click="$router.push('/creer-ma-barre')">
           Créer ma barre
           <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M14 7l5 5-5 5"></path></svg>
         </button>
+
         <button class="viewRecipesBtn" @click="$router.push('/recettes')">
           Consulter les recettes
           <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M14 7l5 5-5 5"></path></svg>
@@ -31,9 +34,25 @@
   </section>
   
   <!-- How it works -->
-  <section>
-    <span>Simple comme bonjour</span>
-    <h1>3 étapes pour composer ta barre</h1>
+  <section class="howItWorks">
+    <div class="hiw_text">
+      <p>SIMPLE COMME BONJOUR</p>
+      <h2>3 étapes pour composer ta barre</h2>
+
+      <div class="hiw_btns">
+        <button class="createBarBtn" @click="$router.push('/creer-ma-barre')">
+          Composer ma barre
+          <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M14 7l5 5-5 5"></path></svg>
+        </button>
+
+        <button class="viewRecipesBtn" @click="$router.push('/recettes')">
+          Consulter les recettes
+          <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M14 7l5 5-5 5"></path></svg>
+        </button>
+
+        <p>ou consulte nos recettes déjà créées et modifiables ;)</p>
+      </div>
+    </div>
       
     <div class="steps">
       <div class="step">
@@ -51,6 +70,7 @@
           <p>Les valeurs se calculent en direct.</p>
         </div>
       </div>
+
       <div class="step">
         <span>3</span>
         <div>
@@ -58,10 +78,8 @@
           <p>Conserve tes barres jusqu’à 7 jours.</p>
         </div>
       </div>
-    </div>
 
-    <button>Composer ma barre</button>
-    <button>Consulter les recettes</button>    
+    </div>
   </section>
 
   <!-- Our why ? -->
@@ -115,7 +133,7 @@
 }
 
 .intro_text {
-  max-width: 40rem;
+  width: 50%;
 }
 
 .home_img {
@@ -125,7 +143,7 @@
   border-radius: 50%;
 }
 
-.createViewBtn {
+.createBarBtn {
   border: 0;
   border-radius: 12px;
   background: var(--brown);
@@ -135,13 +153,13 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 9px;
+  gap: .5rem;
   font-weight: 700;
-  font-size: 14px;
+  font-size: 0.875rem;
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-.createViewBtn:hover {
+.createBarBtn:hover {
   cursor: pointer;
   transform: translateY(-3px);
 }
@@ -149,22 +167,58 @@
 .viewRecipesBtn {
   border: 0;
   background: var(--canvas);
+  border-radius: 0.875rem;
   color: var(--text);
-  min-height: 46px;
-  padding: 0 20px;
+  padding: 0 1.25rem;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 9px;
+  gap: .5rem;
   font-weight: 700;
-  font-size: 14px;
+  font-size: 0.875rem;
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .viewRecipesBtn:hover {
-  opacity: 80%;
   cursor: pointer;
   transform: translateY(-3px);
+}
+
+.howItWorks {
+  padding: 4rem 5rem;
+  background-color: var(--pink);
+  border-radius: 2rem;
+  display: flex;
+}
+
+.hiw_text {
+  width: 50%;
+}
+
+.hiw_btns {
+  display: flex;
+  gap: 1rem;
+  font-size: 0.875rem;
+  margin-top: 2rem;
+}
+
+.steps {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 50%;
+}
+
+.step {
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid var(--tan);
+  color: var(--text);
+}
+
+.step p {
+  font-size: 0.875rem;
+  color: var(--brown);
 }
 
 </style>

@@ -77,7 +77,7 @@ import { RouterLink, RouterView } from 'vue-router'
     justify-content: center;
     gap: 9px;
     font-weight: 700;
-    font-size: 14px;
+    font-size: 0.875rem;
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 

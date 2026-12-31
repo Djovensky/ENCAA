@@ -36,6 +36,15 @@ h1 {
   margin: 0;
 }
 
+h2 {
+  font-family: "DM Serif Display", serif;
+  font-size: 3rem;
+  letter-spacing: -0.15rem;
+  color: var(--text);
+  font-weight: bolder;
+  margin: 0;
+}
+
 em, span {
   color: var(--brown);
 }
