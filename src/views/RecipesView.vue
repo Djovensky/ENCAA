@@ -1,5 +1,5 @@
 <template>
-  <Section>
+  <Section class="recipes_section">
     <span>Nos favoris testés</span>
     <div>
       <h1>Des recettes pour <em>chaque journée</em>.</h1>
@@ -16,7 +16,11 @@
   </Section>
 
   <!-- Recipes list -->
-  <section>
+  <section class="recipes_list">
 
   </section>
 </template>
+
+<style scoped>
+
+</style>
