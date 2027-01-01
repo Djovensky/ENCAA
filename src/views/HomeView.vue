@@ -35,11 +35,11 @@
   
   <!-- How it works -->
   <section class="howItWorks">
-    <div class="hiw_text">
+    <div class="HIW_text">
       <span>SIMPLE COMME BONJOUR</span>
       <h2>3 étapes pour composer ta barre</h2>
 
-      <div class="hiw_btns">
+      <div class="HIW_BTNS">
         <button class="createBarBtn" @click="$router.push('/creer-ma-barre')">
           Composer
           <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M14 7l5 5-5 5"></path></svg>
@@ -82,7 +82,7 @@
   </section>
 
   <!-- Our why ? -->
-  <section class="why_section">
+  <section class="OW_Section">
     <span>POURQUOI LE FAIT MAISON ?</span>
     <div class="OW_text">
       <h2>
@@ -204,19 +204,19 @@
   margin: 4rem 0;
 }
 
-.hiw_text span {
+.HIW_text span {
   font-size: 0.875rem;
   color: var(--brown);
   font-weight: bold;
 }
 
-.hiw_btns {
+.HIW_BTNS {
   display: flex;
   gap: 1rem;
   margin-top: 1.5rem;
 }
 
-.hiw_btns em {
+.HIW_BTNS em {
   color: var(--menu-text);
   font-size: 0.8rem;
   margin-top: 0.5rem;
@@ -274,11 +274,11 @@
 }
 
 /* Section 3 : Our why ? */
-.why_section {
+.OW_Section {
   margin: 4rem 0;
 }
 
-.why_section span {
+.OW_Section span {
   font-size: 0.875rem;
   color: var(--brown);
   font-weight: bold;
