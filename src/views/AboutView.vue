@@ -16,7 +16,7 @@
     <h2>Vous aider à composer <em>votre</em> barre protéinée.</h2>
     <p>
       Nous voulons vous donner les clés pour créer la barre qui vous ressemble, avec des ingrédients simples et un budget maîtrisé.
-      En’CAA est un projet open-source : nous espérons que vous l’utiliserez, le partagerez et le ferez évoluer à votre façon.
+      En’CAA est un projet <a href="https://github.com/Djovensky/ENCAA" title="EN'CAA's GitHub repository" target="_blank" rel="noopener noreferrer">open-source</a> : nous espérons que vous l’utiliserez, le partagerez et le ferez évoluer à votre façon.
     </p>
   </section>
 
@@ -95,6 +95,11 @@
     line-height: 1.7;
     color: var(--text);
     margin: 0;
+  }
+
+  .mission_section a {
+    color: var(--brown);
+    font-weight: bold;
   }
 
   /* Section 3 : team */
